@@ -15,6 +15,9 @@ updates:
         update-types: [version-update:semver-major]
       - dependency-name: '@vitest/coverage-v8'
         update-types: [version-update:semver-major]
+      # Types track the oldest supported Node (engines >=20.19), not the newest.
+      - dependency-name: '@types/node'
+        update-types: [version-update:semver-major]
 
   - package-ecosystem: github-actions
     directory: /
