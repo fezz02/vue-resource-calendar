@@ -22,6 +22,8 @@ All notable changes to this project are documented here. The format follows
 - Labels, locale and formatter overrides for internationalisation.
 - Standalone stylesheet (`@fezz02/vue-resource-calendar/style.css`) themed
   through `--vrc-*` custom properties; no CSS framework or icon library
-  required.
+  required. Event boxes are size containers, so short bookings hide their
+  times (and then their label) instead of overlapping text.
+- Interactive demo on GitHub Pages (`npm run demo:dev`, `demo:build`).
 
 [0.1.0]: https://github.com/fezz02/vue-resource-calendar/releases/tag/v0.1.0

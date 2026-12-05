@@ -72,11 +72,24 @@
     flex: 1 1 auto;
 }
 
+/*
+ * The toolbar has a fixed height (the sticky day header is offset by it), so
+ * on narrow screens the controls scroll sideways instead of wrapping onto a
+ * second line that would be clipped.
+ */
 .vrc-toolbar__controls {
     display: flex;
-    flex-wrap: wrap;
+    flex: 0 1 auto;
+    flex-wrap: nowrap;
     align-items: center;
     gap: 0.5rem;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.vrc-toolbar__controls > * {
+    flex: none;
 }
 
 .vrc-button,
@@ -411,6 +424,7 @@
     cursor: pointer;
     pointer-events: auto;
     transition: transform 150ms ease;
+    container: vrc-event / inline-size;
 }
 
 .vrc-event:hover {
@@ -452,10 +466,35 @@
 
 .vrc-event__label {
     display: block;
+    overflow: hidden;
     padding: 0 0.5rem;
     font-size: 0.75rem;
     font-weight: 600;
     line-height: 1.375;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+/*
+ * Each event box is its own size container: short bookings drop the times,
+ * then the label, instead of overlapping text. The full label stays in the
+ * button's `title` tooltip.
+ */
+@container vrc-event (max-width: 7.5rem) {
+    .vrc-event__start,
+    .vrc-event__end {
+        display: none;
+    }
+
+    .vrc-event__label {
+        padding: 0;
+    }
+}
+
+@container vrc-event (max-width: 2.75rem) {
+    .vrc-event__label {
+        display: none;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -4,6 +4,8 @@
 [![npm](https://img.shields.io/npm/v/@fezz02/vue-resource-calendar.svg)](https://www.npmjs.com/package/@fezz02/vue-resource-calendar)
 [![license](https://img.shields.io/npm/l/@fezz02/vue-resource-calendar.svg)](./LICENSE)
 
+**[Live demo →](https://fezz02.github.io/vue-resource-calendar/)**
+
 A Vue 3 resource-timeline calendar: one row per resource (room, machine, desk,
 person, ...), one column per day, events packed into lanes so overlaps never
 hide each other.

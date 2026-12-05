@@ -7,6 +7,7 @@ Thanks for helping out! Bug reports, ideas and pull requests are welcome.
 ```bash
 npm ci
 npm run test:watch
+npm run demo:dev     # interactive playground on http://localhost:5173, uses src/ directly
 ```
 
 Node 20.19 or newer is required.

@@ -14,7 +14,7 @@
     ],
     "license": "MIT",
     "author": "fezz02",
-    "homepage": "https://github.com/fezz02/vue-resource-calendar#readme",
+    "homepage": "https://fezz02.github.io/vue-resource-calendar/",
     "bugs": {
         "url": "https://github.com/fezz02/vue-resource-calendar/issues"
     },
@@ -53,6 +53,8 @@
         "test": "vitest run",
         "test:watch": "vitest",
         "test:coverage": "vitest run --coverage",
+        "demo:dev": "vite --config vite.demo.config.ts",
+        "demo:build": "vite build --config vite.demo.config.ts",
         "prepublishOnly": "npm run lint:check && npm run typecheck && npm run test:coverage && npm run build"
     },
     "peerDependencies": {

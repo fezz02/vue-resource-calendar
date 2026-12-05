@@ -1,0 +1,202 @@
+:root {
+    color-scheme: light;
+    background: #f8fafc;
+}
+
+:root[data-theme='dark'] {
+    color-scheme: dark;
+    background: #0b1120;
+}
+
+body {
+    margin: 0;
+    font-family:
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        'Segoe UI',
+        sans-serif;
+}
+
+.demo {
+    --demo-bg: #f8fafc;
+    --demo-card: #ffffff;
+    --demo-text: #0f172a;
+    --demo-muted: #64748b;
+    --demo-border: #e2e8f0;
+    --demo-accent: #2563eb;
+
+    min-height: 100vh;
+    padding: 2rem clamp(1rem, 4vw, 3rem);
+    box-sizing: border-box;
+    background: var(--demo-bg);
+    color: var(--demo-text);
+}
+
+.demo--dark {
+    --demo-bg: #0b1120;
+    --demo-card: #111827;
+    --demo-text: #e5e7eb;
+    --demo-muted: #94a3b8;
+    --demo-border: #1f2937;
+    --demo-accent: #60a5fa;
+
+    /* The calendar is themed entirely through its --vrc-* custom properties. */
+    --vrc-bg: #111827;
+    --vrc-surface: #0f172a;
+    --vrc-surface-strong: #1e293b;
+    --vrc-border: #1f2937;
+    --vrc-border-strong: #334155;
+    --vrc-text: #e5e7eb;
+    --vrc-text-soft: #cbd5e1;
+    --vrc-text-muted: #94a3b8;
+    --vrc-accent: #60a5fa;
+    --vrc-closed-stripe: rgba(148, 163, 184, 0.12);
+    --vrc-event-border: rgba(0, 0, 0, 0.35);
+}
+
+.demo__hero {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+
+.demo__title {
+    margin: 0 0 0.5rem;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    letter-spacing: -0.02em;
+}
+
+.demo__tagline {
+    max-width: 46rem;
+    margin: 0;
+    color: var(--demo-muted);
+    line-height: 1.55;
+}
+
+.demo__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.demo__links a {
+    color: var(--demo-accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.demo__links a:hover {
+    text-decoration: underline;
+}
+
+.demo__install {
+    display: inline-flex;
+    gap: 0.75rem;
+    align-items: center;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--demo-border);
+    border-radius: 0.5rem;
+    background: var(--demo-card);
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.demo__install span {
+    color: var(--demo-muted);
+    font-size: 0.8rem;
+}
+
+.demo__controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--demo-border);
+    border-radius: 0.75rem;
+    background: var(--demo-card);
+    font-size: 0.875rem;
+}
+
+.demo__controls label {
+    display: inline-flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.demo__controls select {
+    padding: 0.25rem 0.5rem;
+    border: 1px solid var(--demo-border);
+    border-radius: 0.375rem;
+    background: var(--demo-bg);
+    color: inherit;
+    font: inherit;
+}
+
+.demo__controls output {
+    min-width: 3.5rem;
+    color: var(--demo-muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.demo__calendar {
+    overflow: hidden;
+    border: 1px solid var(--demo-border);
+    border-radius: 0.75rem;
+    background: var(--demo-card);
+}
+
+.demo__details,
+.demo__hint {
+    margin: 1rem 0 0;
+    font-size: 0.9rem;
+}
+
+.demo__details {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--demo-border);
+    border-radius: 0.75rem;
+    background: var(--demo-card);
+}
+
+.demo__details p {
+    margin: 0.25rem 0 0;
+}
+
+.demo__swatch {
+    flex: none;
+    width: 0.75rem;
+    height: 0.75rem;
+    margin-top: 0.3rem;
+    border-radius: 999px;
+}
+
+.demo__close {
+    margin-left: auto;
+    border: 0;
+    background: none;
+    color: var(--demo-muted);
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+.demo__muted,
+.demo__hint {
+    color: var(--demo-muted);
+}
+
+.demo__footer {
+    margin-top: 2rem;
+    color: var(--demo-muted);
+    font-size: 0.8rem;
+}

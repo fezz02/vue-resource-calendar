@@ -7,7 +7,7 @@ import vue from 'eslint-plugin-vue';
 
 export default defineConfigWithVueTs(
     {
-        ignores: ['dist/**', 'coverage/**', 'node_modules/**'],
+        ignores: ['dist/**', 'demo-dist/**', 'coverage/**', 'node_modules/**'],
     },
     vue.configs['flat/recommended'],
     vueTsConfigs.strictTypeChecked,
