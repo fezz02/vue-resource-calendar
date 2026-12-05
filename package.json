@@ -18,7 +18,10 @@
     "bugs": {
         "url": "https://github.com/fezz02/vue-resource-calendar/issues"
     },
-    "repository": "github:fezz02/vue-resource-calendar",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/fezz02/vue-resource-calendar.git"
+    },
     "type": "module",
     "sideEffects": [
         "**/*.css"
